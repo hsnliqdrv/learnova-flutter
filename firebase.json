@@ -1,0 +1,50 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "learnova-98ea7",
+          "appId": "1:785935739730:android:728a17f10bae889938e88b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "learnova-98ea7",
+          "configurations": {
+            "android": "1:785935739730:android:728a17f10bae889938e88b",
+            "ios": "1:785935739730:ios:629d023a7809742e38e88b",
+            "macos": "1:785935739730:ios:629d023a7809742e38e88b",
+            "web": "1:785935739730:web:cdbce8002015e0a038e88b",
+            "windows": "1:785935739730:web:cd9c4180e2e9648c38e88b"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "frameworksBackend": {
+      "region": "us-central1"
+    },
+    "rewrites": [
+      {
+        "source": "/app/finishSignIn/**",
+        "destination": "/app/index.html"
+      },
+      {
+        "source": "/app/**",
+        "destination": "/app/index.html"
+      },
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

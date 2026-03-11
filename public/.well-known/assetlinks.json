@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.amathing.learnova",
+      "sha256_cert_fingerprints": [
+        "95:BD:D7:7D:89:8D:EA:DA:44:89:5C:CF:27:46:C0:EB:6A:F5:36:6C:F7:5B:AB:72:9F:07:99:AE:9A:53:BC:09",
+        "64:CE:9F:0C:85:B0:D5:B3:E4:F6:59:80:13:1E:35:C6:1F:88:19:57:DB:5A:7C:16:EC:A1:98:C6:12:14:FE:4D"
+      ]
+    }
+  }
+]
